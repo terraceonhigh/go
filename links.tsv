@@ -1,5 +1,5 @@
 # slug	destination	(lines starting with # are ignored; each slug also gets an UPPERCASE alias for compact QR codes)
 cc	https://www.eventbrite.ca/e/terraces-craft-circle-tickets-2007329113414
 craft-circle	https://www.eventbrite.ca/e/terraces-craft-circle-tickets-2007329113414
-open-for-business	https://terrace.zone/papers/open-for-business.pdf
-militia	https://terrace.zone/talks/pafmm-maritime-militia.pdf
+open-for-business	https://terrace.zone/writing/open-for-business.html
+militia	https://terrace.zone/writing/militia.html
